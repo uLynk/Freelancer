@@ -1,0 +1,8 @@
+com\example\freelancer\controller\FreelancerController.class
+com\example\freelancer\entity\Freelancer$FreelancerBuilder.class
+com\example\freelancer\entity\Skill$SkillBuilder.class
+com\example\freelancer\FreelancerServiceApplication.class
+com\example\freelancer\repository\FreelancerRepository.class
+com\example\freelancer\entity\Freelancer.class
+com\example\freelancer\entity\Skill.class
+com\example\freelancer\service\FreelancerService.class
