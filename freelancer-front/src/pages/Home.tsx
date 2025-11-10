@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { getFreelancers } from "../api/freelancers";
+import { getFreelancers } from "../api/freelancer";
 
 
 export default function Home() {
